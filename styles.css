@@ -4,21 +4,29 @@ body {
     -moz-background-size: cover;
     -o-background-size: cover;
     background-size: cover;
-    color: #efefee;
+    color: whitesmoke;
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
     
 }
+iframe {
+    width: 50%;
+}
 
 h1 {
     color: burlywood;
-    text-align: center;
+    text-align: center
 }
 
 
 h2 {
     text-align: left;
+    color: black;
+}
+
+h3 {
+    color: darkslategrey;
 }
 
 img {
@@ -36,7 +44,7 @@ img {
 }
 
 .main-nav .logo {
-    height: 75px;
+    height: 150px;
     width: auto;
     margin-right: 2em;
 }
